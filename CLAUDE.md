@@ -29,7 +29,8 @@ because the site deploys through Actions.
   fails a build that loads a resource from another origin. Self-host anything new from npm.
 - **No claims an app can't back up.** An app's privacy page must match what the app does. If an
   app ever needs a permission or stores something new, update its `apps.json` entry and
-  `privacyUpdated` in the same change.
+  `privacyUpdated` in the same change. Its `requires` must match the app's deployment target and
+  device family; change them together.
 - Keep the 390 px phone layout working. Animations must respect `prefers-reduced-motion`.
 
 ## Testing
