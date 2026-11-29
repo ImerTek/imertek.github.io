@@ -9,8 +9,9 @@ rules live in [ImerTek/studio](https://github.com/ImerTek/studio). Read `PRINCIP
 before writing copy.
 
 **Current Status:** first version, November 2026. One app (Scan), still in development.
-The custom domain imertek.ca is not connected yet: verify it in the ImerTek org's Pages settings,
-add the DNS records, then set it in this repo's Pages settings. A `CNAME` file isn't needed,
+Served at https://imertek.ca: the domain is verified for the ImerTek org, DNS is at Cloudflare
+with every record set to "DNS only" (the proxy would add cookies and break GitHub's certificate),
+and HTTPS is enforced. `www` and imertek.github.io redirect to the apex. There's no `CNAME` file,
 because the site deploys through Actions.
 
 ## Structure
