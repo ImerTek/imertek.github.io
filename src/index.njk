@@ -1,0 +1,69 @@
+---
+layout: base.njk
+bodyClass: home
+description: ImerTek makes small, free iPhone apps that each do one job well, with no ads, no accounts and no tracking.
+---
+<section class="hero">
+  <p class="eyebrow reveal" style="--i:0">ImerTek · free iPhone apps</p>
+  <h1 class="reveal" style="--i:1">Apps that don’t <em>want</em> anything from&nbsp;you.</h1>
+  <p class="lede reveal" style="--i:2">
+    Each ImerTek app replaces one that got worse by trying to make money out of its users. They do one
+    job, they do it on your phone, and then they get out of your way.
+  </p>
+</section>
+
+<section class="receipt-wrap reveal" style="--i:3" aria-labelledby="receipt-title">
+  <div class="receipt">
+    <h2 id="receipt-title" class="receipt-head">
+      <span>What it costs you</span>
+      <span class="receipt-meta">Every app · every version</span>
+    </h2>
+    <dl class="receipt-lines">
+      <div><dt>Price</dt><dd>$0.00</dd></div>
+      <div><dt>Subscription</dt><dd>none</dd></div>
+      <div><dt>In-app purchases</dt><dd>none</dd></div>
+      <div><dt>Ads</dt><dd>0</dd></div>
+      <div><dt>Accounts to create</dt><dd>0</dd></div>
+      <div><dt>Data collected</dt><dd>none</dd></div>
+      <div><dt>Nags to upgrade</dt><dd>0</dd></div>
+    </dl>
+    <p class="receipt-total"><span>Total</span><span>$0.00</span></p>
+    <p class="receipt-foot">Source code included at no charge</p>
+  </div>
+</section>
+
+<section id="apps" class="apps" aria-labelledby="apps-title">
+  <div class="section-head">
+    <h2 id="apps-title">The apps</h2>
+    <p>One so far. More as they earn a place on a phone.</p>
+  </div>
+  <ul class="app-list" role="list">
+    {% for app in apps %}
+    <li class="app-card">
+      <a href="/apps/{{ app.slug }}/">
+        <span class="app-number" aria-hidden="true">{{ app.number }}</span>
+        <span class="app-name">{{ app.name }}</span>
+        <span class="app-line">{{ app.oneLiner }}</span>
+        <span class="stamp{% if not app.released %} stamp-pending{% endif %}">{{ app.status }}</span>
+      </a>
+    </li>
+    {% endfor %}
+    <li class="app-card app-card-empty" aria-hidden="true">
+      <span class="app-number">02</span>
+      <span class="app-name">Next</span>
+      <span class="app-line">Whatever on the phone gets annoying enough.</span>
+    </li>
+  </ul>
+</section>
+
+<section class="promises" aria-labelledby="promises-title">
+  <h2 id="promises-title" class="section-kicker">The short version of the rules</h2>
+  <ol class="promise-list">
+    <li><strong>Free, with nothing to sell.</strong> No price, no tiers, no tip jar.</li>
+    <li><strong>No accounts, no tracking.</strong> The App Store label reads “Data Not Collected”, and it’s true.</li>
+    <li><strong>On your phone, offline.</strong> Your data leaves only when you share it.</li>
+    <li><strong>One job, done well.</strong> A feature that doesn’t serve the job doesn’t ship.</li>
+    <li><strong>Open source.</strong> Every app’s code is public, under the MIT License.</li>
+  </ol>
+  <p><a class="arrow-link" href="/principles/">All seven principles</a></p>
+</section>

@@ -1,0 +1,20 @@
+{
+  "name": "imertek.github.io",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The ImerTek website: small, free iPhone apps with no ads, no accounts and no tracking.",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource/atkinson-hyperlegible": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0"
+  }
+}

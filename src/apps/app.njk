@@ -1,0 +1,44 @@
+---
+layout: base.njk
+pagination:
+  data: apps
+  size: 1
+  alias: app
+permalink: "/apps/{{ app.slug }}/"
+eleventyComputed:
+  title: "{{ app.name }}"
+  description: "{{ app.name }} by ImerTek. {{ app.oneLiner }} Free, with no ads, no accounts and no tracking."
+---
+<article class="app-page">
+  <header class="app-hero">
+    <p class="eyebrow reveal" style="--i:0">App {{ app.number }}</p>
+    <h1 class="reveal" style="--i:1">{{ app.name }}</h1>
+    <p class="lede reveal" style="--i:2">{{ app.oneLiner }}</p>
+    <p class="stamp{% if not app.released %} stamp-pending{% endif %} reveal" style="--i:3">{{ app.status }}</p>
+  </header>
+
+  <div class="app-body">
+    <section>
+      <h2>What it does</h2>
+      <p>{{ app.description }}</p>
+      <ul class="tick-list">
+        {% for f in app.features %}<li>{{ f }}</li>{% endfor %}
+      </ul>
+      <p class="aside">It exists to replace {{ app.replaces }}.</p>
+    </section>
+
+    <aside class="app-facts" aria-label="At a glance">
+      <dl>
+        <div><dt>Price</dt><dd>Free</dd></div>
+        <div><dt>Data collected</dt><dd>None</dd></div>
+        <div><dt>Needs</dt><dd>iPhone, iOS 18 or later</dd></div>
+        <div><dt>Get it</dt><dd>{% if app.appStore %}<a href="{{ app.appStore }}">App Store</a>{% else %}Not released yet{% endif %}</dd></div>
+      </dl>
+      <ul class="fact-links" role="list">
+        <li><a href="/apps/{{ app.slug }}/privacy/">Privacy policy</a></li>
+        <li><a href="/apps/{{ app.slug }}/support/">Support</a></li>
+        <li><a href="{{ app.repo }}">Source code</a></li>
+      </ul>
+    </aside>
+  </div>
+</article>

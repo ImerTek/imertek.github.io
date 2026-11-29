@@ -1,0 +1,26 @@
+---
+layout: base.njk
+bodyClass: prose-page
+pagination:
+  data: apps
+  size: 1
+  alias: app
+permalink: "/apps/{{ app.slug }}/support/"
+eleventyComputed:
+  title: "{{ app.name }} support"
+  description: "How to get help with {{ app.name }} by ImerTek."
+---
+<article class="prose">
+  <p class="eyebrow"><a href="/apps/{{ app.slug }}/">{{ app.name }}</a></p>
+  <h1>Support</h1>
+
+  <h2>Something not working, or an idea?</h2>
+  <p>Open an issue on <a href="{{ app.repo }}/issues">{{ app.name }}’s GitHub page</a>. Say what you were doing, what you expected, and what happened instead, plus your iPhone model and iOS version. A free GitHub account is needed to post.</p>
+  <p>Please don’t attach scans or screenshots of personal documents. Issues are public.</p>
+
+  <h2>Your data</h2>
+  <p>Everything {{ app.name }} stores stays on your phone, so ImerTek can’t recover anything for you. Export what matters to you from inside the app, and keep your iPhone backed up.</p>
+
+  <h2>What to expect</h2>
+  <p>ImerTek is one person making free apps. Issues are read, but there’s no promised response time, and a request that would break <a href="/principles/">the principles</a>, such as cloud sync through someone else’s servers, will be turned down.</p>
+</article>

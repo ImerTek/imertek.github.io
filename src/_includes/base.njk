@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ description or site.tagline }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2ede3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="{{ title or site.name }}">
+  <meta property="og:description" content="{{ description or site.tagline }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="{{ bodyClass }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-label="ImerTek home">
+      <span class="wordmark-mark" aria-hidden="true">i</span>ImerTek
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#apps"{% if page.url.startsWith("/apps/") %} aria-current="true"{% endif %}>Apps</a></li>
+        <li><a href="/principles/"{% if page.url == "/principles/" %} aria-current="page"{% endif %}>Principles</a></li>
+        <li><a href="{{ site.github }}">Source</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="colophon">
+    <p class="colophon-line">
+      <span>{{ site.name }}</span>
+      <span>Made in Canada</span>
+      <span>No cookies, no analytics, no third-party anything</span>
+    </p>
+    <p class="colophon-links">
+      <a href="/privacy/">Website privacy</a>
+      <a href="{{ site.principles }}">The principles, in full</a>
+      <a href="{{ site.github }}">GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>

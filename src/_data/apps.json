@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "scan",
+    "name": "Scan",
+    "number": "01",
+    "status": "In development",
+    "released": false,
+    "oneLiner": "Turns paper into searchable PDFs.",
+    "description": "Point your iPhone at a page and Scan finds the edges, straightens it and cleans it up. Every page keeps exactly how the paper looks, with an invisible layer of text on top, so you can search a PDF, select a line and copy it.",
+    "features": [
+      "Multi-page scans with automatic edge detection",
+      "Searchable PDFs: the text is recognised on your phone, not in the cloud",
+      "A library of past scans, searchable by their words",
+      "Reorder, rotate, delete and re-crop pages, or add more later",
+      "Colour, greyscale or black and white, at the file size you choose",
+      "Share to Files, Mail, Messages or AirDrop"
+    ],
+    "replaces": "scanner apps that want a subscription before they'll export a PDF",
+    "stores": "scans, their page images and the text recognised in them",
+    "permissions": [
+      {
+        "name": "Camera",
+        "why": "to scan documents. The camera is only used while you're scanning, and only the pages you keep are saved."
+      }
+    ],
+    "repo": "https://github.com/ImerTek/scan",
+    "appStore": null,
+    "privacyUpdated": "2026-11-29"
+  }
+]
