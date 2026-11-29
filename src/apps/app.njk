@@ -31,7 +31,7 @@ eleventyComputed:
       <dl>
         <div><dt>Price</dt><dd>Free</dd></div>
         <div><dt>Data collected</dt><dd>None</dd></div>
-        <div><dt>Needs</dt><dd>iPhone, iOS 18 or later</dd></div>
+        <div><dt>Needs</dt><dd>{{ app.requires }}</dd></div>
         <div><dt>Get it</dt><dd>{% if app.appStore %}<a href="{{ app.appStore }}">App Store</a>{% else %}Not released yet{% endif %}</dd></div>
       </dl>
       <ul class="fact-links" role="list">
