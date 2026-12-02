@@ -8,7 +8,7 @@ pagination:
 permalink: "/apps/{{ app.slug }}/support/"
 eleventyComputed:
   title: "{{ app.name }} support"
-  description: "How to get help with {{ app.name }} by ImerTek."
+  description: "How to get help with {{ app.name }}{% if 'ImerTek' not in app.name %} by ImerTek{% endif %}."
 ---
 <article class="prose">
   <p class="eyebrow"><a href="/apps/{{ app.slug }}/">{{ app.name }}</a></p>

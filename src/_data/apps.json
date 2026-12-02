@@ -1,13 +1,13 @@
 [
   {
     "slug": "scan",
-    "name": "Scan",
+    "name": "ImerTek Scan",
     "number": "01",
     "status": "In development",
     "released": false,
     "oneLiner": "Turns paper into searchable PDFs.",
     "requires": "iPhone, iOS 27 or later",
-    "description": "Point your iPhone at a page and Scan finds the edges, straightens it and cleans it up. Every page keeps exactly how the paper looks, with an invisible layer of text on top, so you can search a PDF, select a line and copy it.",
+    "description": "Point your iPhone at a page and ImerTek Scan finds the edges, straightens it and cleans it up. Every page keeps exactly how the paper looks, with an invisible layer of text on top, so you can search a PDF, select a line and copy it.",
     "features": [
       "Multi-page scans with automatic edge detection",
       "Searchable PDFs: the text is recognised on your phone, not in the cloud",
