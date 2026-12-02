@@ -8,7 +8,7 @@ pagination:
 permalink: "/apps/{{ app.slug }}/privacy/"
 eleventyComputed:
   title: "{{ app.name }} privacy policy"
-  description: "Privacy policy for {{ app.name }} by ImerTek. It collects nothing."
+  description: "Privacy policy for {{ app.name }}{% if 'ImerTek' not in app.name %} by ImerTek{% endif %}. It collects nothing."
 ---
 <article class="prose">
   <p class="eyebrow"><a href="/apps/{{ app.slug }}/">{{ app.name }}</a></p>

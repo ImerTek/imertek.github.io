@@ -7,7 +7,7 @@ pagination:
 permalink: "/apps/{{ app.slug }}/"
 eleventyComputed:
   title: "{{ app.name }}"
-  description: "{{ app.name }} by ImerTek. {{ app.oneLiner }} Free, with no ads, no accounts and no tracking."
+  description: "{{ app.name }}{% if 'ImerTek' not in app.name %} by ImerTek{% endif %}. {{ app.oneLiner }} Free, with no ads, no accounts and no tracking."
 ---
 <article class="app-page">
   <header class="app-hero">
