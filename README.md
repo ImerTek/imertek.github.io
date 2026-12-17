@@ -20,6 +20,10 @@ comes from [the studio's template](https://github.com/ImerTek/studio/blob/main/P
 filled in from the app's `stores` and `permissions` fields. Change `privacyUpdated` whenever
 either one changes.
 
+Screenshots are optional. Put 660 x 1434 WebP files in `src/assets/screenshots/<slug>/` and list
+them under `screenshots`, each with `alt` text that describes the screen. Scan's are made from
+`docs/app-store/screenshots/` in its repo with `cwebp -q 82 -resize 660 1434`.
+
 ## License
 
 Code under MIT (see [LICENSE](LICENSE)). The fonts are served from npm packages under the SIL Open

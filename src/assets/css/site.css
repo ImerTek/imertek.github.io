@@ -512,6 +512,24 @@ h1, h2, h3 {
 }
 .app-hero .lede { margin: 0; }
 
+/* One row of five on a wide screen; a sideways scroll on a narrow one. */
+.app-shots { padding-top: 2.5rem; }
+.app-shots ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+.app-shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: .9rem;
+}
+
 .app-body {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr);
@@ -651,6 +669,15 @@ h1, h2, h3 {
   .home main { grid-template-columns: 1fr; }
   .home .hero { padding-bottom: 0; }
   .home .receipt-wrap { grid-column: 1; grid-row: auto; padding-top: 2.5rem; }
+  .app-shots {
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 2rem var(--gutter) .75rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding: 0 var(--gutter);
+  }
+  .app-shots ul { grid-template-columns: repeat(5, 15rem); width: max-content; }
+  .app-shots li { scroll-snap-align: start; }
   .app-body { grid-template-columns: 1fr; }
   .app-facts { position: static; }
 }
