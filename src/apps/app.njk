@@ -17,6 +17,14 @@ eleventyComputed:
     <p class="stamp{% if not app.released %} stamp-pending{% endif %} reveal" style="--i:3">{{ app.status }}</p>
   </header>
 
+  {% if app.screenshots %}
+  <section class="app-shots" aria-label="Screenshots" tabindex="0">
+    <ul role="list">
+      {% for shot in app.screenshots %}<li><img src="/assets/screenshots/{{ app.slug }}/{{ shot.file }}" alt="{{ shot.alt }}" width="660" height="1434"></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <div class="app-body">
     <section>
       <h2>What it does</h2>

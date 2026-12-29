@@ -16,6 +16,28 @@
       "Colour, greyscale or black and white, at the file size you choose",
       "Share to Files, Mail, Messages or AirDrop"
     ],
+    "screenshots": [
+      {
+        "file": "1-select.webp",
+        "alt": "Select and copy text from the page: two lines of a scanned chowder recipe are highlighted, with a menu offering Copy."
+      },
+      {
+        "file": "2-library.webp",
+        "alt": "All your scans in one place: a list of six scans, from a recipe to a furnace service report, each with its date and page count."
+      },
+      {
+        "file": "3-search.webp",
+        "alt": "Find a scan by the words in it: searching for furnace finds a hardware store receipt and a service report."
+      },
+      {
+        "file": "4-share.webp",
+        "alt": "Pick the colour and size, then share: a two-page letter with colour and quality menus, an estimated file size and a Share PDF button."
+      },
+      {
+        "file": "5-edit.webp",
+        "alt": "Rotate, crop, reorder or add pages: a scan being edited, with those controls beside each page."
+      }
+    ],
     "replaces": "scanner apps that want a subscription before they'll export a PDF",
     "stores": "scans, their page images and the text recognised in them",
     "permissions": [
