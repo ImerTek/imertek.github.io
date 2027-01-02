@@ -3,8 +3,8 @@
     "slug": "scan",
     "name": "ImerTek Scan",
     "number": "01",
-    "status": "In development",
-    "released": false,
+    "status": "Released",
+    "released": true,
     "oneLiner": "Turns paper into searchable PDFs.",
     "requires": "iPhone, iOS 27 or later",
     "description": "Point your iPhone at a page and ImerTek Scan finds the edges, straightens it and cleans it up. Every page keeps exactly how the paper looks, with an invisible layer of text on top, so you can search a PDF, select a line and copy it.",
@@ -47,7 +47,7 @@
       }
     ],
     "repo": "https://github.com/ImerTek/scan",
-    "appStore": null,
+    "appStore": "https://apps.apple.com/app/id6848790711",
     "privacyUpdated": "2026-11-29"
   }
 ]

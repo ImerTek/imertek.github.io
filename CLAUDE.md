@@ -8,7 +8,8 @@ A static Eleventy 3 site with Nunjucks templates. It has no client-side JavaScri
 rules live in [ImerTek/studio](https://github.com/ImerTek/studio). Read `PRINCIPLES.md` there
 before writing copy.
 
-**Current Status:** first version, November 2026. One app (Scan), still in development.
+**Current Status:** first version, November 2026. One app, ImerTek Scan, released on the App
+Store in January 2027.
 Served at https://imertek.ca: the domain is verified for the ImerTek org, DNS is at Cloudflare
 with every record set to "DNS only" (the proxy would add cookies and break GitHub's certificate),
 and HTTPS is enforced. `www` and imertek.github.io redirect to the apex. There's no `CNAME` file,
